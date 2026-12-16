@@ -18,6 +18,9 @@ description: Select, prepare, validate and explain phylogenomic workflows using 
 
 ## Find the relevant guidance
 
+For a project overview and release history, see the [README](README.md) and
+[changelog](CHANGELOG.md).
+
 Load only references needed for the current request.
 
 | Request | Read next |

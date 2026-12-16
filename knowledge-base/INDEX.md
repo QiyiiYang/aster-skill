@@ -38,3 +38,5 @@ Use [database lookup](database-lookup.md) to locate candidates by taxon. Check [
 ## Using historical literature summaries
 
 Literature and platform summaries provide context for their cited studies. Confirm current software behavior against the installed version and upstream documentation. Historical commands, thresholds, or examples do not authorize changes to an analysis.
+
+For earlier community Q&A and bibliography, see the [historical digest](historical-digest.md). Treat historical material as context and verify current tool behavior against the installed release.
