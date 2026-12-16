@@ -9,6 +9,8 @@ install every scientific tool or run an entire analysis as a single command.
 
 > **Version 0.1.0** · English project files · Responds in the user's language
 
+![ASTER-SKILL workflow overview](figures/aster-skill-graphical-abstract.png)
+
 ## What it covers
 
 The workflow is organized into five layers. The skill helps select a suitable
