@@ -17,16 +17,6 @@ The workflow is organized into five layers. The skill helps select a suitable
 route, check required inputs, clarify biological and computational choices,
 prepare a handoff, and review outputs and execution evidence.
 
-```mermaid
-flowchart LR
-    L1["L1 · Read and sample QC\nWASTER · RNA · WGS / target capture"]
-    L2["L2 · Sequence preparation\nRNA / target recovery · BUSCO · mapping · orthology"]
-    L3["L3 · Alignments and trees\nWGA · alignment QC · concatenation · gene trees"]
-    L4["L4 · Species trees\nTwo-step · site-based"]
-    L5["L5 · Discordance\nDescribe · attribute causes"]
-    L1 --> L2 --> L3 --> L4 --> L5
-```
-
 Available routes depend on the input. Examples include reference mapping,
 BUSCO markers, user-specified target sets, OrthoFinder with optional synteny
 refinement, coding loci, whole-genome alignment, and ROADIES. Species-tree
