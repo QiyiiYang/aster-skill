@@ -59,9 +59,11 @@ project files are in English.
 
 ## Installation
 
-Download the release archive `aster-skill-v0.1.0.zip` from the GitHub release.
-Extract it and point the AI harness to the resulting skill directory, the
-directory containing `SKILL.md`. See the
+Download the [v0.1.0 skill archive](release-assets/aster-skill-v0.1.0.zip)
+and extract it. Point the AI harness to the resulting skill directory, the
+directory containing `SKILL.md`. The [SHA-256 checksum](release-assets/aster-skill-v0.1.0.zip.sha256)
+and [file manifest](release-assets/aster-skill-v0.1.0.manifest.json) are
+available alongside the archive. See the
 [environment setup wizard](environment-setup-wizard/README.md) for installing,
 reusing, repairing, and auditing software environments. Installation is
 intentionally separate from starting an analysis.

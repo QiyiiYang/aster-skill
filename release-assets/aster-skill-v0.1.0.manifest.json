@@ -1,0 +1,1157 @@
+{
+  "version": "0.1.0",
+  "archive": "aster-skill-v0.1.0.zip",
+  "sha256": "624e10ba899a3714fc568063e4b6ffc74f274c3f58782c4122103d44bf13378e",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "size": 230,
+      "sha256": "85a0da880b9f90e49fea68c27515f054a9193d1ee3291e72610e6db96d94c663"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 744,
+      "sha256": "760ef29b323419d8baf6774eae841332532ac8d69b36426dbce3d0a0a8f6daf5"
+    },
+    {
+      "path": "environment-setup-wizard/dependencies.json",
+      "size": 10741,
+      "sha256": "6ffe778bd2cc786743d2ab95fcb5ec1aeb66c3edcdb7914d58950317e0a1a01b"
+    },
+    {
+      "path": "environment-setup-wizard/README.md",
+      "size": 16651,
+      "sha256": "e9429d4c18ef3e079ff9a9165d81c290fb6cbbd91ac5fa3d058b65d8959a975c"
+    },
+    {
+      "path": "error-doctor/README.md",
+      "size": 2529,
+      "sha256": "b0055e8d425aa58a955caf35dd4c7d87191b08b78c7b9abc18f01aff0a64045e"
+    },
+    {
+      "path": "error-doctor/references/common-pitfalls.md",
+      "size": 6630,
+      "sha256": "803688151cdddc11b8cca789fdf66deea44d81d214c586340e4888cb805c33f1"
+    },
+    {
+      "path": "error-doctor/references/environment-errors.md",
+      "size": 1592,
+      "sha256": "b182db63508d06695925eaab0294c3bd10c8bfec905197aacce4f0b3291f5bff"
+    },
+    {
+      "path": "error-doctor/references/execution-errors.md",
+      "size": 1516,
+      "sha256": "f021ef2260fadaaa522318aa651d54b97a7259943831b7aedcb14416fcd4ac05"
+    },
+    {
+      "path": "error-doctor/references/input-errors.md",
+      "size": 1301,
+      "sha256": "131106adc8ff51357216edb334fa7ae72a7faa488bfaf6696d5907fbb8b10baf"
+    },
+    {
+      "path": "error-doctor/references/result-validation.md",
+      "size": 1227,
+      "sha256": "a7794508f36d053cb4b6a410eb4d8d1c82698dfc4e6682ad53cd8cf7173f3017"
+    },
+    {
+      "path": "error-doctor/references/tool-errors.md",
+      "size": 1401,
+      "sha256": "a8e307832260134b28f0e7c78e983c4ce047ac8cea7a2c82dc9848febd3878c3"
+    },
+    {
+      "path": "knowledge-base/all-probe-sets.md",
+      "size": 6515,
+      "sha256": "bd29adcb6f0cd5ae2f4a39995acaabc1d5dee86c9c297fb8501e1c0d6659cd5e"
+    },
+    {
+      "path": "knowledge-base/ASTER-doc-ASTRAL-Pro.md",
+      "size": 9671,
+      "sha256": "77b8a3e56cf580bd764164c92f49ebb160efebcdfdaf419bc3e246845033e6da"
+    },
+    {
+      "path": "knowledge-base/ASTER-doc-ASTRAL.md",
+      "size": 13665,
+      "sha256": "6026b2fbfa39903c5a54ab516a07e97f5b7122d72a884f7545f8ba1f26877abb"
+    },
+    {
+      "path": "knowledge-base/ASTER-doc-CASTER.md",
+      "size": 11670,
+      "sha256": "7f40ef26c7ad43311f499fcbece2d80de71652001cac55003e9a44ed72b43466"
+    },
+    {
+      "path": "knowledge-base/ASTER-doc-Dstar.md",
+      "size": 6930,
+      "sha256": "1762e42f663fe43b87b3ade8fc33af5f928633b381456687a0a190dbcd462434"
+    },
+    {
+      "path": "knowledge-base/ASTER-doc-general.md",
+      "size": 7265,
+      "sha256": "f4cf45a0a4b8250651f87fc69acb8a7bfa60b9caedafcab2e1fdf14c95c20085"
+    },
+    {
+      "path": "knowledge-base/ASTER-doc-TAPER.md",
+      "size": 4210,
+      "sha256": "ca030a8a7e4455ff85bc1bfd1284feb976cae392be5d91b953ecc93038adabce"
+    },
+    {
+      "path": "knowledge-base/ASTER-doc-WASTER.md",
+      "size": 9109,
+      "sha256": "e4a91d3d6e50ce26d82898fefe5875890ea1f679c58ae90c6539c7094fe2201b"
+    },
+    {
+      "path": "knowledge-base/busco-vs-uce.md",
+      "size": 9800,
+      "sha256": "80ee5ca49e67ff3ab643db6725d366d0f90b6f8142024e213a3d24bd91eb2f7d"
+    },
+    {
+      "path": "knowledge-base/CAPTUS.md",
+      "size": 7459,
+      "sha256": "dd941c87ad700a003472cfc42021dc48da50b58dc41b90f3636701dc40fd5d8e"
+    },
+    {
+      "path": "knowledge-base/database-lookup.md",
+      "size": 12680,
+      "sha256": "5a1f9ce0835e3327c3a456f74e9667ed0a659c2ddf11df493f8548a2f07395a6"
+    },
+    {
+      "path": "knowledge-base/GeneMiner2.md",
+      "size": 5121,
+      "sha256": "e6a2157d5a132e22202912d550158e08e6dcc11618bcbafac4f028a3b97b86f4"
+    },
+    {
+      "path": "knowledge-base/historical-digest.md",
+      "size": 10754,
+      "sha256": "d65e21986320edf7058a0ff2e50cab24b3d6665b62e79563bb8dc44a0d9bfca7"
+    },
+    {
+      "path": "knowledge-base/HybSuite.md",
+      "size": 3860,
+      "sha256": "8ddb079ac9e0c0fecd10d3d6a5d3ceb89504fccb590fbd11db95cd6dcab493e5"
+    },
+    {
+      "path": "knowledge-base/INDEX.md",
+      "size": 4162,
+      "sha256": "6c7cb3d61caf0f3fe52d7ab8d9985f0b7e96002bb2ef594fb8802d43885b8987"
+    },
+    {
+      "path": "knowledge-base/Kubatko2026_evolving_view.md",
+      "size": 6585,
+      "sha256": "8fc4ed5d1b29d8143d4ce735742dfbc6438eea35d8d12fe063bdebc185b76385"
+    },
+    {
+      "path": "knowledge-base/lcWGS-vs-target-capture-Davis2025.md",
+      "size": 2607,
+      "sha256": "f280f30ed58c33fcd4bd988f4fec0fa5d312b76c90e653390ccba6fbdcd19156"
+    },
+    {
+      "path": "knowledge-base/lcWGS-vs-UCE-Branstetter2026.md",
+      "size": 3758,
+      "sha256": "dc59e982d81e67bf2e4f89b92ee3e913d7414afbf93dfee8fd111058ded40c69"
+    },
+    {
+      "path": "knowledge-base/paper-summaries-platforms.md",
+      "size": 6611,
+      "sha256": "e423a0b3cf7886b2202b9e0d7a1148da90316cdcacba91f0213d92a132fd44d2"
+    },
+    {
+      "path": "knowledge-base/paper-summaries-theory.md",
+      "size": 17023,
+      "sha256": "1112b3fdde91b51e02e5b6d4a7d4ed5e444298e79fb48b03599c451ba5b412c0"
+    },
+    {
+      "path": "knowledge-base/target-probe-sets.md",
+      "size": 7347,
+      "sha256": "fd34fba5e0e9073259b6be0ccae6e043f40dd5771f7378472ed75c4461bd3839"
+    },
+    {
+      "path": "knowledge-base/uce-assembly-comparison-bossert2024.md",
+      "size": 3749,
+      "sha256": "6cb9f66a5017635b3b7d2224883c45a16edc6650d4650bb6ee0725ea0705ec7d"
+    },
+    {
+      "path": "parameter-advisor/inference.md",
+      "size": 3390,
+      "sha256": "ea88109ad344948ed079b4c0ac8fc43103539ed9fa5362fba42a0ecb2b42dcd1"
+    },
+    {
+      "path": "parameter-advisor/README.md",
+      "size": 3959,
+      "sha256": "3d47e1451660477aeda83250903cecc2d5e0bb2c91a17028a09a0c2786bb8f07"
+    },
+    {
+      "path": "parameter-advisor/recovery.md",
+      "size": 1988,
+      "sha256": "fa11ccaa1c7dd871ef04cff73040f4cdcc7cb69830834861c7d9987a36017918"
+    },
+    {
+      "path": "parameter-advisor/upstream.md",
+      "size": 3168,
+      "sha256": "97dffa23071a079f54466143d69bb6c1342b19e23cc50e959a7bbbbad137682e"
+    },
+    {
+      "path": "parameter-advisor/wga.md",
+      "size": 14119,
+      "sha256": "e779d258de351d8b19e94fa6197bd52c20297ad43f292974d758e87951857211"
+    },
+    {
+      "path": "pipeline-templates/cluster/slurm_stage_run.sh",
+      "size": 1396,
+      "sha256": "237ec211e9e408383ca6b24e486790fdcc88a2949f0fa19dc879bb68dac6468e"
+    },
+    {
+      "path": "pipeline-templates/cluster/stage_run.py",
+      "size": 21826,
+      "sha256": "b6b611e4b0a02ba56a837558f42cc3471fb47fcf2b905b4f0eda4e343c0ffaf4"
+    },
+    {
+      "path": "pipeline-templates/env/aster_skill_2.7.yml",
+      "size": 370,
+      "sha256": "acffcbff7b46b8e1215e8914d10293316b2430dc275a80bd30ff718e0977a176"
+    },
+    {
+      "path": "pipeline-templates/env/aster_skill_3.10.yml",
+      "size": 1296,
+      "sha256": "971f6252eb275fe52abcda1396f38a36288fa3c09c3b55b2775b98b249ad30d0"
+    },
+    {
+      "path": "pipeline-templates/env/aster_skill_3.11.yml",
+      "size": 643,
+      "sha256": "0ad4545891158444cad01f900c96de440b1e3b778fd300dd4e1d2ad62a6b3980"
+    },
+    {
+      "path": "pipeline-templates/env/aster_skill_3.12.yml",
+      "size": 289,
+      "sha256": "81c0d79facdf1465d62c0f49e57b4a94fee1d766403880e53b026511ab78c1ee"
+    },
+    {
+      "path": "pipeline-templates/env/aster_skill_3.9.yml",
+      "size": 744,
+      "sha256": "e38f67d89d4e29a37a67018d710fc6c4ad66bcd217d864252b771b4d98859ec2"
+    },
+    {
+      "path": "pipeline-templates/env/conda_init.sh",
+      "size": 2236,
+      "sha256": "ca8f09a28b42f4eb6465624487fc5c9924b83bf522b654e50cf857abc79147c7"
+    },
+    {
+      "path": "pipeline-templates/env/install.sh",
+      "size": 1502,
+      "sha256": "8991de7f4d2bbe177eaca598ab4c6e17fa0e9cec3ef4c4c37b960acfb9920af3"
+    },
+    {
+      "path": "pipeline-templates/env/install_paup.py",
+      "size": 1850,
+      "sha256": "386568cfcba5313f35d22166791a4dd050354425ff401ff24f54c0a0fe6a96ef"
+    },
+    {
+      "path": "pipeline-templates/env/setup_taper.py",
+      "size": 3723,
+      "sha256": "0f5840504d68f3ffffc7836616e8f81375b2dcc52299ed8b165ffff1f893aafc"
+    },
+    {
+      "path": "pipeline-templates/execution_context.py",
+      "size": 1057,
+      "sha256": "d5fce90893aa823900918127e291995494f0618e6696e4d55483d317a9f3edfc"
+    },
+    {
+      "path": "pipeline-templates/L1-01-waster/estimate_branch_lengths.py",
+      "size": 10294,
+      "sha256": "ef51bb86a6f812188e7fc94d3a3308abffa496ea677d39ce7c08cc6b5fbc6de1"
+    },
+    {
+      "path": "pipeline-templates/L1-01-waster/prepare_reads.py",
+      "size": 18981,
+      "sha256": "133c2d3022f9e212f2e78af3b0e9bf19b869d1b680cd0059901a2e0155f767ad"
+    },
+    {
+      "path": "pipeline-templates/L1-01-waster/prepare_reads_slurm.sh",
+      "size": 1541,
+      "sha256": "5175842409277f6f83691ce06bbd5854d9b0fdea1bd548e229be64cb18fc63cb"
+    },
+    {
+      "path": "pipeline-templates/L1-01-waster/waster.sh",
+      "size": 1816,
+      "sha256": "07c59f576a618089678ca167ad614f606c1649cf763443a40260d303f6bdd3b1"
+    },
+    {
+      "path": "pipeline-templates/L1-01-waster/waster_pipeline.py",
+      "size": 36576,
+      "sha256": "df91033658585c3ae8f4b967e89dc4a2836877ebbb3ffcd5dff06ae4975511f9"
+    },
+    {
+      "path": "pipeline-templates/L1-01-waster/waster_slurm.sh",
+      "size": 578,
+      "sha256": "8541239da535c73d428d43083ad0f7153b2dc13c62744345ee81af0e8e985de3"
+    },
+    {
+      "path": "pipeline-templates/L1-02-rna-seq-qc/rna_qc.py",
+      "size": 8565,
+      "sha256": "f4f6294e9f8db92a505aba3bf58769a88f92955fbef7b28c49f7b03e95900c5e"
+    },
+    {
+      "path": "pipeline-templates/L1-02-rna-seq-qc/rna_qc.sh",
+      "size": 707,
+      "sha256": "04cf6bc47fb93acebb1943c182591de14c64e154e7ccf19b81d2d0187557436b"
+    },
+    {
+      "path": "pipeline-templates/L1-02-rna-seq-qc/rna_qc_slurm.sh",
+      "size": 490,
+      "sha256": "fd367400f79c42048c77b17e1081f814dbf93e7ad0b9eaf92f5c1d3524f6f306"
+    },
+    {
+      "path": "pipeline-templates/L1-03-wgs-target-capture-qc/publish_qc_manifest.py",
+      "size": 2265,
+      "sha256": "2eb5646f839d32ec74454d3901f728175e12854caddf2a96f21f98245e3ca5b3"
+    },
+    {
+      "path": "pipeline-templates/L1-03-wgs-target-capture-qc/qc_fastq_local.sh",
+      "size": 3470,
+      "sha256": "d2fb11deb53601f7eb8e9b144843d2ebb303acc59d1b9366a5763f97bf555f32"
+    },
+    {
+      "path": "pipeline-templates/L1-03-wgs-target-capture-qc/qc_fastq_slurm.sh",
+      "size": 3118,
+      "sha256": "79514319d34d22c29ea230b392c93cad106ebd4868da4d91f44ff4b58548465d"
+    },
+    {
+      "path": "pipeline-templates/L2-01-assembly/rna_pipeline.py",
+      "size": 23462,
+      "sha256": "da922fb832497ecac6422b919988cf8426836cc89913be741df80145d372fc73"
+    },
+    {
+      "path": "pipeline-templates/L2-01-assembly/rna_prepare.sh",
+      "size": 925,
+      "sha256": "2400e959ad054fd75b939be8243c6be3a70db7a80b8dbddc4e44442c28730960"
+    },
+    {
+      "path": "pipeline-templates/L2-01-assembly/rna_prepare_slurm.sh",
+      "size": 519,
+      "sha256": "298768e0e98c95354a272cedb30e04f3a2d8270d06d2b3eaad2ea0c91cbad93f"
+    },
+    {
+      "path": "pipeline-templates/L2-01-assembly/rna_trinity.sh",
+      "size": 484,
+      "sha256": "6932d1b2afaa46e1609ce096c01505ad853f5c281f8c2b047d7643362fd4198c"
+    },
+    {
+      "path": "pipeline-templates/L2-02-target-capture-assembly/captus.sh",
+      "size": 1386,
+      "sha256": "1b3124516456633c95b02311778f5260928485478042e8be083d52ff9a3cb0b4"
+    },
+    {
+      "path": "pipeline-templates/L2-02-target-capture-assembly/geneminer2.sh",
+      "size": 1390,
+      "sha256": "6c05b5751bd773968d52c2e7512a98f0c42bc35b43f4bf4692735c761e8a879e"
+    },
+    {
+      "path": "pipeline-templates/L2-02-target-capture-assembly/hybpiper.sh",
+      "size": 1388,
+      "sha256": "7e256e194426f36d2931b8a69b98ae66cce22c7ec056a52381de9e1fe6312ea7"
+    },
+    {
+      "path": "pipeline-templates/L2-02-target-capture-assembly/merge_gm2.py",
+      "size": 2762,
+      "sha256": "ea08857624359ee149d02b4f6204761369e813334914dd599a620553a872a94a"
+    },
+    {
+      "path": "pipeline-templates/L2-02-target-capture-assembly/merge_gm2.sh",
+      "size": 1252,
+      "sha256": "51e11aac62acb4031e5519561898e1935ded6949086e89b36884f5e65afd5c30"
+    },
+    {
+      "path": "pipeline-templates/L2-02-target-capture-assembly/prepare_inputs.py",
+      "size": 1924,
+      "sha256": "0d97739a9130911d4c51ca2e6772c61199eef8089ce2540145d570878a2f0fff"
+    },
+    {
+      "path": "pipeline-templates/L2-02-target-capture-assembly/prepare_inputs.sh",
+      "size": 1445,
+      "sha256": "f4d00374bbad6eba7ea33bcaa484927d8a2f9bf9472bd2c93ed76ec36f7fcf81"
+    },
+    {
+      "path": "pipeline-templates/L2-02-target-capture-assembly/target_io.py",
+      "size": 10985,
+      "sha256": "66011bc62bcb45fe383e020462b20db056b0dc719da8cf35a0863c86a6ef6888"
+    },
+    {
+      "path": "pipeline-templates/L2-02-target-capture-assembly/target_pipeline.py",
+      "size": 17244,
+      "sha256": "9564f0a7cd4e9f23d0913d9f282bd61492328f7e07561d80d62eec2c0a4a16b9"
+    },
+    {
+      "path": "pipeline-templates/L2-03-busco/assess_proteins.py",
+      "size": 7152,
+      "sha256": "18ec0633213e6ef6c91109b172b7a519cfbbc0d5b23e007ba0a3d70e9c14b140"
+    },
+    {
+      "path": "pipeline-templates/L2-03-busco/assess_proteins_slurm.sh",
+      "size": 1122,
+      "sha256": "8a5d67f4ccae1f25f34f47dccc2a973791423c5d604455b8bca781e2281ebac2"
+    },
+    {
+      "path": "pipeline-templates/L2-03-busco/busco.sh",
+      "size": 1865,
+      "sha256": "0dc27ac21392bce0a1c836cb14d87de44c7d5cbad326d47793167dc05220a336"
+    },
+    {
+      "path": "pipeline-templates/L2-03-busco/busco_marker_io.py",
+      "size": 13237,
+      "sha256": "120e4814a91c42db23d19be86c18cd80d22a8ad0bf31d6a524a5438faef46dca"
+    },
+    {
+      "path": "pipeline-templates/L2-03-busco/busco_markers.py",
+      "size": 9260,
+      "sha256": "5ebe6843f821f8f5a00ed2cccd7d2b9c1847933fa946bfb7c7af6a97c25c6516"
+    },
+    {
+      "path": "pipeline-templates/L2-03-busco/markers_slurm.sh",
+      "size": 2116,
+      "sha256": "10f78d07708cf3cded7d520d6d1b5a1e94b0e6398d1cbdcb17f74fbca9858727"
+    },
+    {
+      "path": "pipeline-templates/L2-03-busco/merge_busco_orthologs.py",
+      "size": 4584,
+      "sha256": "9a483da196757cc716767106f4ff92f884ee0781914533901570d783d70fb7ba"
+    },
+    {
+      "path": "pipeline-templates/L2-03-busco/rna_busco.sh",
+      "size": 1802,
+      "sha256": "e26a0a9b0d53ff4c597be0e742efccbd70ba1479494806badfc99248d642a229"
+    },
+    {
+      "path": "pipeline-templates/L2-03-busco/validate_busco.py",
+      "size": 2099,
+      "sha256": "de84490f1fd3190a6094f1c090853db74b597d12eb3142b742d043d0ddad6f06"
+    },
+    {
+      "path": "pipeline-templates/L2-04-ref-mapping/mapping.sh",
+      "size": 1289,
+      "sha256": "b04aec9d85f97591fdab7dfcbc4f7cc35d33c8bfb558aeebb388b82a7c5f6390"
+    },
+    {
+      "path": "pipeline-templates/L2-04-ref-mapping/mapping_io.py",
+      "size": 17908,
+      "sha256": "9fbcc92ae55663b7a051d9e340592a0a493fc25a3a5be359f3270a93be1ebf5a"
+    },
+    {
+      "path": "pipeline-templates/L2-04-ref-mapping/mapping_pipeline.py",
+      "size": 21805,
+      "sha256": "911387328affa0ea825d136ab0479d126332217857b0eebce950d1b62082e726"
+    },
+    {
+      "path": "pipeline-templates/L2-04-ref-mapping/mapping_process.py",
+      "size": 2010,
+      "sha256": "37abe4247f1dbc94259d137f9ab74cb4a22e1069feec3828b2d44e1ef9a3981c"
+    },
+    {
+      "path": "pipeline-templates/L2-04-ref-mapping/mapping_slurm.sh",
+      "size": 1530,
+      "sha256": "ddec5f9d15fa66c719ad6f03a1c5bdd5103fa2c29379830b86328ce8eb1c54dc"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/export_datasets.py",
+      "size": 12013,
+      "sha256": "63f5d53215faf890fa42f6d46f28a4b48040d912efe8ba67d88e5c9475d11939"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/export_orthofinder.sh",
+      "size": 1107,
+      "sha256": "60a18d03fbdc92cc72bc3c98460255d75d0ba4636c4cf363ee15844e1c408542"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/export_sog_cds.py",
+      "size": 10882,
+      "sha256": "5e69b23d79c9f983aa09c788d6a55ed721a320342f79f8becb035c6032501e03"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/genome_annotation.py",
+      "size": 10021,
+      "sha256": "9ecfba0f0863c2191146c56d768de2ecb19d5744321057c07b73bf8ae2ff984e"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/genome_orthofinder.sh",
+      "size": 1493,
+      "sha256": "596e242e90c74b9211a18044cc186b5506a46bb92777d1bf6a23aaffc98d8831"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/orthofinder_inputs.py",
+      "size": 13728,
+      "sha256": "3cab1ea03eaa45736c94b126fda9aaa75bb633571a2dbc7538798d42c37211db"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/orthofinder_native.py",
+      "size": 9410,
+      "sha256": "ee0d45777112b330ae91961b3f4cc0e33b2b633c436462041fe4a7b533c27152"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/orthofinder_pipeline.py",
+      "size": 16959,
+      "sha256": "4d4c7c347242c309bf2daf7bc123e3b638279a5e320b5af11111d3dd8db38cbc"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/orthofinder_store.py",
+      "size": 3082,
+      "sha256": "cb557dfdcf655de46de5759a93fa35f962e827da16838a46d639c62728913e78"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/prepare_annotated_genomes.py",
+      "size": 17784,
+      "sha256": "35c5c10c444ce5db4b879da1bd3cc9763145503bd36c0a791538337a1bee3754"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/rna_orthofinder.sh",
+      "size": 1487,
+      "sha256": "6dea8ba601fb1f7ce08d94de30f5effadb5a4d11ac2b13d2a8b8127e6b339c83"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/sog_single_copy_to_fasta.py",
+      "size": 4180,
+      "sha256": "fdab4f6658f4bddf82959252ddd61ffea31b8caffc5380dba60f55089903ea6f"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/soi_filter_cluster.sh",
+      "size": 1107,
+      "sha256": "f1a921e57083b4388100fc9ee56c2fd99ae46b61b38cfe7c80104e519b48a7e2"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/synteny_io.py",
+      "size": 13554,
+      "sha256": "352ff0e3cf11c4b09bfd612c7d891e9ab76badf42108f77e43906ea553040829"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/synteny_pipeline.py",
+      "size": 20299,
+      "sha256": "d200b6ada68bf14eafa64c8978b36e30b2fb558f666b67a4ae984718a6b1a31c"
+    },
+    {
+      "path": "pipeline-templates/L2-05-orthofinder/wgdi_pairwise.sh",
+      "size": 1178,
+      "sha256": "2c1525fc26d487c06668b3d2070f3594ee4491b3c5bd755ef74fbe5ec1829f71"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/align.sh",
+      "size": 7712,
+      "sha256": "f03ddee9416e918c5618f5b0ecc29fcee064faf26cc92affc585fee86d1ed21e"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/align_clipkit.sh",
+      "size": 2020,
+      "sha256": "606d8909e38a4ba9e183ac9370d69295d2323e718c8b9726af017483d995181d"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/align_filter.sh",
+      "size": 2697,
+      "sha256": "f76a7fda9d33e7303c2d229accfb0c16ba431e0fb284af1493669da3676cb2f8"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/align_mafft.sh",
+      "size": 2588,
+      "sha256": "ad2988c893337b87fd913ed5f32084b34c84fff114d4707f33b56875029f63c5"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/align_taper.sh",
+      "size": 3154,
+      "sha256": "edc3639763a02ba8d36715a6ee5ebe9012da9ffa76f8b6c6946beaa586c10e13"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/align_trimal.sh",
+      "size": 1988,
+      "sha256": "b9230b2581dd5472abbdbfec7e9380b00f4098be8989c7bb68269200bd204c39"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/alignment_pipeline.py",
+      "size": 16763,
+      "sha256": "39cb72faa57008e4d2edf5cc73e52171e8551f386795817e13ee7d650729fc82"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/prefilter_sequences.py",
+      "size": 10962,
+      "sha256": "5ff68870dc1c4f2b29976400381c1b0dfe84b09d65057307c82667f175a10d8f"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/roadies_preflight.py",
+      "size": 17234,
+      "sha256": "c5ba96825be308e0f2c18d0d38644bd675167b7fefbea349b363dfef89ce2e88"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/validate_alignments.py",
+      "size": 5346,
+      "sha256": "026ea41a75f11b6a20d59edc122de72f19f06cc9c36b40055f41f22796f209f6"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/wga_export_adapter.py",
+      "size": 2341,
+      "sha256": "5c4d2f4da5c1c2864213bee46ca90f6ac95aea6c5e81d0fc3e7cb2d999d8d4b1"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/wga_guide.py",
+      "size": 11828,
+      "sha256": "f1c2abca57828d4abad09834c8ac431202c4cca8580ba72428d0a39871314f8c"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/wga_pipeline.py",
+      "size": 24932,
+      "sha256": "f63ae6465dc4531b1144a7f6b3ac956cee518f8361e113e9f5cd1be0cc35bcb3"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/wga_roadies.py",
+      "size": 16589,
+      "sha256": "3d013d73c8654c1eea5f94565d8153273c980aa8ce52819f96acbb6bee63b3bf"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/wga_stage.sh",
+      "size": 822,
+      "sha256": "a2ab8b7a6f64394798174af2eff1d5641bd176531302e064c916630828306da6"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/wga_windows.py",
+      "size": 12569,
+      "sha256": "ef0f4c03282a60fe451b6ef5b2925e4a57e0d3401e441e745cc13f134fcdae6e"
+    },
+    {
+      "path": "pipeline-templates/L3-01-alignment/wga_windows.sh",
+      "size": 1020,
+      "sha256": "b2900608720f0efef5c3dd2d369df8b4ae2df90cd5fe87da70b1e1767b71f4e2"
+    },
+    {
+      "path": "pipeline-templates/L3-02-sequence-evaluate/filter_sequences.py",
+      "size": 20759,
+      "sha256": "dca984d4400c31617a0a31368501fc19fb559b8493f0d86f119f69b45ec84d79"
+    },
+    {
+      "path": "pipeline-templates/L3-02-sequence-evaluate/sequence_metrics.py",
+      "size": 23071,
+      "sha256": "936aeb3da993fb62a4dcd21cfb82b06c1a5af5081aa38c05bf7b01f04a1e5d6e"
+    },
+    {
+      "path": "pipeline-templates/L3-02-sequence-evaluate/trimal_cleaning.py",
+      "size": 4696,
+      "sha256": "c35c27c35272c09a1b6d292ca96baff3dfff72061ddf82e93065806fc1cbb1e6"
+    },
+    {
+      "path": "pipeline-templates/L3-02-sequence-evaluate/wga_maffilter.sh",
+      "size": 5823,
+      "sha256": "55917fdb463e92cbf2799d6d1bc51466040366b3b9887c8d1a4ae8480f5a02a4"
+    },
+    {
+      "path": "pipeline-templates/L3-02-sequence-evaluate/wga_window_evaluate.py",
+      "size": 14159,
+      "sha256": "2b54b7e2750f856682335bfb913500946843959d4a51c6568feae0acd621e0cf"
+    },
+    {
+      "path": "pipeline-templates/L3-03-concatenation/alternative_models.py",
+      "size": 7741,
+      "sha256": "b1050500c080d6060e45d54980109f560ecc4778cb996c4bc017eb01f960304b"
+    },
+    {
+      "path": "pipeline-templates/L3-03-concatenation/bayesian.py",
+      "size": 8262,
+      "sha256": "2a48f47827cd886e2131c330f31084f6dd7ee444a701e0ca5076674827b61300"
+    },
+    {
+      "path": "pipeline-templates/L3-03-concatenation/concatenate.py",
+      "size": 18177,
+      "sha256": "8d3fa2f24d7b3eaafd034d37fef6b6cd02fb7a339fdd68a9555844ed358993c7"
+    },
+    {
+      "path": "pipeline-templates/L3-03-concatenation/concatenate_iqtree.sh",
+      "size": 724,
+      "sha256": "af75f50e96c5dad2fddd1f9c74e2603db470a9a067a03f5f8c756c54c1569ca0"
+    },
+    {
+      "path": "pipeline-templates/L3-03-concatenation/partition_models.py",
+      "size": 6847,
+      "sha256": "37d063253dd9efe7745695334850f1fc6c3d50468f8434ba4405c21f15b01f68"
+    },
+    {
+      "path": "pipeline-templates/L3-04-gene-trees/gene_trees.py",
+      "size": 15140,
+      "sha256": "741dd2659041385dd0940b1654353d9a886fa2a15af20ab11e5f617730e99d37"
+    },
+    {
+      "path": "pipeline-templates/L3-04-gene-trees/gene_trees.sh",
+      "size": 695,
+      "sha256": "71c861939e410e6a69726f8f465705fe0309718c011c6eac5722162485e564a6"
+    },
+    {
+      "path": "pipeline-templates/L3-04-gene-trees/tree_search.py",
+      "size": 13217,
+      "sha256": "9b19537daa11d83c23a2360a7fa2493615fd9f6a5623b67169cebb646455da5b"
+    },
+    {
+      "path": "pipeline-templates/L3-05-gene-tree-evaluate/evaluate_gene_trees.py",
+      "size": 18410,
+      "sha256": "d1ea0677871180c65cd9cfaeadcf3f45ea4b3311ac511126d8717db092743f6f"
+    },
+    {
+      "path": "pipeline-templates/L3-05-gene-tree-evaluate/evaluate_gene_trees.sh",
+      "size": 746,
+      "sha256": "0b46f419421f29b1b4cf8494e1ccbb2b5d6ff21a31d6330df6c875e9b6702e34"
+    },
+    {
+      "path": "pipeline-templates/L3-05-gene-tree-evaluate/tree_diagnostics.py",
+      "size": 10574,
+      "sha256": "b7b269c8c9ec15f50d2f656eb54ecfb4ed30616794f0099f4c0f12901b71bac4"
+    },
+    {
+      "path": "pipeline-templates/L3-05-gene-tree-evaluate/tree_rebuild.py",
+      "size": 11220,
+      "sha256": "48ae1d66cb869276d388caa5305a4943ccba932de600ac33c058350ae00afa07"
+    },
+    {
+      "path": "pipeline-templates/L4-01-two-step/infer_species_tree.py",
+      "size": 15128,
+      "sha256": "e0781d49812edfb8cbeb556863abac72a03354876bc59ea71830d99a9b7ec37e"
+    },
+    {
+      "path": "pipeline-templates/L4-01-two-step/run_astral.sh",
+      "size": 869,
+      "sha256": "474d2e94d4a21a07a97e855c2c52b50513154d272d126e06cde3caaf5df5ea75"
+    },
+    {
+      "path": "pipeline-templates/L4-02-site-based/infer_site_tree.py",
+      "size": 14337,
+      "sha256": "896216ad50dec49968dc463e9948f9fdad59fbb9967645158f671170061a893e"
+    },
+    {
+      "path": "pipeline-templates/L5-01-discordance/discordance.py",
+      "size": 10902,
+      "sha256": "d80ed4ecced66b021d04232825615942722c2a9aaaf24aa73b29d0c3fb789860"
+    },
+    {
+      "path": "pipeline-templates/L5-01-discordance/run_discordance.sh",
+      "size": 793,
+      "sha256": "4710dd81c9b9936eb43d56413a5642ec4533c3e924f8ec6b282e6a59c36d8700"
+    },
+    {
+      "path": "pipeline-templates/L5-02-discordance-attribution/attribution.py",
+      "size": 9241,
+      "sha256": "7e79f9e67e1e492aed78967988d8af2dcc174526f95d378f96525102733f001d"
+    },
+    {
+      "path": "pipeline-templates/L5-02-discordance-attribution/run_attribution.sh",
+      "size": 805,
+      "sha256": "3f687246778abf0601c699c7ca9f229aed8f2840cff11a2898e9c54d81a5c35b"
+    },
+    {
+      "path": "pipeline-templates/l5_bpp.py",
+      "size": 7868,
+      "sha256": "18da5b5114213825af0fd3765fbcf131591741caa513a1a49d9331d4772d9229"
+    },
+    {
+      "path": "pipeline-templates/l5_common.py",
+      "size": 15126,
+      "sha256": "5f8e54972345506a6ab881504007431ed2e7357cd0905e0139d50ae4d3945c7b"
+    },
+    {
+      "path": "pipeline-templates/l5_patterns.py",
+      "size": 8273,
+      "sha256": "3cdfe5d57b334b1e58eac009d6935bdd4e18451f6a23ae95a752f1cbf8bd95fd"
+    },
+    {
+      "path": "pipeline-templates/read_handoff.py",
+      "size": 2375,
+      "sha256": "6139deae4a99cb008c518425ec0ce3c97fd5bef53f67035ed51598df1864f309"
+    },
+    {
+      "path": "pipeline-templates/rna_reads.py",
+      "size": 3995,
+      "sha256": "5a5c6250b29b890161b248936479618b434e78e1fe50b0ab5b0d6c3ec43a04e9"
+    },
+    {
+      "path": "pipeline-templates/wga_io.py",
+      "size": 14553,
+      "sha256": "faeba44a57ecfeb29534e322e4f47572a97749fdb67c890e7283975513c18978"
+    },
+    {
+      "path": "pipeline-templates/wga_runtime.py",
+      "size": 6605,
+      "sha256": "692b9cb9a5a4a98d2193fc5b66133bdb223bac6e27fdd7b496823087ea4244fd"
+    },
+    {
+      "path": "pipeline-templates/wga_window_io.py",
+      "size": 3707,
+      "sha256": "81f183e3c1d6abf7ad79947d05c0ca7310fd21c327e77b3d26ef29293311cb4c"
+    },
+    {
+      "path": "pipeline-templates/workflow_io.py",
+      "size": 4722,
+      "sha256": "6432c16b8486e41ac675698e409609cbd351495437e1eefc4c837602afacc66f"
+    },
+    {
+      "path": "README.md",
+      "size": 6795,
+      "sha256": "9b1fff27b2d07ba2ebfbd97599385b1785155a980852bb749442d7384076b879"
+    },
+    {
+      "path": "references/analysis-confirmation.md",
+      "size": 4282,
+      "sha256": "1ceea7016cbcdd5ae75dfe383b4e58440507d1be2a02454224542604425de69c"
+    },
+    {
+      "path": "references/astral-large-trees.md",
+      "size": 4690,
+      "sha256": "72dbd5415bbadf83a2c14f8491beb00cb01af07de6a7afbca03b5d7c55503510"
+    },
+    {
+      "path": "references/bilingual-interaction.md",
+      "size": 8556,
+      "sha256": "0d1f42eaac6e726c9cc6b76fd09d0d4b8eeef0990533dcdf24f8f497105d000e"
+    },
+    {
+      "path": "references/citations.md",
+      "size": 10087,
+      "sha256": "efba3f933e53bd694e5fc0e8c2f6dc6be42aed25c9f41eb0294e38a4d019244b"
+    },
+    {
+      "path": "references/concatenation.md",
+      "size": 4411,
+      "sha256": "4a7163c2594ddef98003cdc4278a000c90f0660d9240956fc1c6b279a78ad900"
+    },
+    {
+      "path": "references/diagnostics.md",
+      "size": 1865,
+      "sha256": "41d3c24b6ddc0eea4c1f0d33c611afa6d9e2bf35e723953410e610dfdff3ab31"
+    },
+    {
+      "path": "references/downstream.md",
+      "size": 10489,
+      "sha256": "0a73d39c5f9079e257abe12c59804c9e40c050804a9f412260dea09d4931e0af"
+    },
+    {
+      "path": "references/environment.md",
+      "size": 18973,
+      "sha256": "33f60244b970edd22cb2cf3671d9c49ec00dd13f7d9633a61b6addf8e7c2c2d0"
+    },
+    {
+      "path": "references/gene-tree-evaluation.md",
+      "size": 5591,
+      "sha256": "cfddc69cfed8abcdc60d129ffd2106af0d044c1842ec07e8d16a28ce44be2fd8"
+    },
+    {
+      "path": "references/gene-trees.md",
+      "size": 6074,
+      "sha256": "cc6650725e6aedd3860035a224cbdeeddb6347d37db59704082bdf9236a98bb2"
+    },
+    {
+      "path": "references/genome-annotation.md",
+      "size": 9290,
+      "sha256": "8ae7eeccdeeb0b4eef42df1a7e7c551dd89cf5ba029bf4b9d2ac3f1daf30cdcb"
+    },
+    {
+      "path": "references/genome-phylogeny.md",
+      "size": 9327,
+      "sha256": "b8bb06ec3f04bff5622c5ac3d2ef026b76e2ec12f43f880e956ee0a06ee39b8f"
+    },
+    {
+      "path": "references/installation.md",
+      "size": 518,
+      "sha256": "30d2d1963444c824b4d4daf700269f9ff07df7bcfa1e6f5c2623d2e6d7094ba5"
+    },
+    {
+      "path": "references/l5-analysis.md",
+      "size": 12925,
+      "sha256": "ef0c1b8d06130de2542941d4a8eacfbe7ede4ff3b3e37b5040c9773b2c7986bb"
+    },
+    {
+      "path": "references/mapping-intake.md",
+      "size": 6736,
+      "sha256": "76550e03ace45f7ea2a3a5766953eab90352e383d046b2ebcd5e6ddfb06413d0"
+    },
+    {
+      "path": "references/node-local-jobs.md",
+      "size": 9803,
+      "sha256": "6b5dc8de35dfcb414f30608946aa5984190e29c8a02cf9843a4217296d3bdc5d"
+    },
+    {
+      "path": "references/orthofinder-inputs.md",
+      "size": 17336,
+      "sha256": "afefffc19cbb67526bd229bb5987a5dbe33a2deb482d71cc1b5c864b7b079dbb"
+    },
+    {
+      "path": "references/parameters.md",
+      "size": 9320,
+      "sha256": "ca86140aab6794145ff4af7a68ce1b50c9e093160d3fc2d06b2f02ce74ef467b"
+    },
+    {
+      "path": "references/pipeline-execution.md",
+      "size": 13202,
+      "sha256": "97811be905a5af87fad3b3153396a9f4cea8a7b44e11588e17e7f69d97e8b3dd"
+    },
+    {
+      "path": "references/pipeline-L1-01-waster.md",
+      "size": 14949,
+      "sha256": "f30a87952cbe35e1880e876a2687996130e333c91fc670f58847a80496c74c1b"
+    },
+    {
+      "path": "references/pipeline-L1-02-rna-seq-qc.md",
+      "size": 4526,
+      "sha256": "5f754be8913c4ccffa9f39c1c8bc30a5abcabe20d906b4da230c0efbfcbc8561"
+    },
+    {
+      "path": "references/pipeline-L1-03-wgs-target-capture-qc.md",
+      "size": 8795,
+      "sha256": "ef50746864b8eb77ecdd19a6f2b8c238a1e3dcebf923811c94d04e0b8770a4da"
+    },
+    {
+      "path": "references/pipeline-L2-01-assembly.md",
+      "size": 9798,
+      "sha256": "a79442ff7d062a0dfc3defaebc0ea5a32f418018b745598a0352cbb3655d48b5"
+    },
+    {
+      "path": "references/pipeline-L2-02-target-capture-assembly.md",
+      "size": 12177,
+      "sha256": "05193a89974647bac45b9efe9054d2089e1eb3822a4337eeb29aedd51c5f6f21"
+    },
+    {
+      "path": "references/pipeline-L2-03-busco.md",
+      "size": 19339,
+      "sha256": "ed593d25318e5963d6dfa57f5877d0b591bde2dd5a68a34022ba74de86ffc914"
+    },
+    {
+      "path": "references/pipeline-L2-04-ref-mapping.md",
+      "size": 13166,
+      "sha256": "73ddf5a278cb28c291df3aea112d1c986cca3e41f51173e3ccd257631d0c2210"
+    },
+    {
+      "path": "references/pipeline-L2-05-orthofinder.md",
+      "size": 9089,
+      "sha256": "52172b22a1e4df44dfe88a431a1282d483b72a97c66f9648973ae9159a767f39"
+    },
+    {
+      "path": "references/pipeline-L3-01-alignment.md",
+      "size": 16576,
+      "sha256": "f7c671ca8eddd9a915f83304ff3ce86d46d0a4460a376ffdcdc6b9c63a27d2cb"
+    },
+    {
+      "path": "references/pipeline-L3-02-sequence-evaluate.md",
+      "size": 24556,
+      "sha256": "681926caf156f76ba50c7d06285e6c0ef70d144f2db031c7d8a28b0ee47791fb"
+    },
+    {
+      "path": "references/pipeline-L3-03-concatenation.md",
+      "size": 11462,
+      "sha256": "3509e55164fb082088288d3350440890d762054553ef4ac78a78985626f499e9"
+    },
+    {
+      "path": "references/pipeline-L3-04-gene-trees.md",
+      "size": 7036,
+      "sha256": "57e482ddfd8ea64e126412f9c51ed69cb78fcfe5857ea05c00bff93c0328371a"
+    },
+    {
+      "path": "references/pipeline-L3-05-gene-tree-evaluate.md",
+      "size": 9234,
+      "sha256": "d457f0be33e3170a8808fd6f05c836942da5b656bffee5c297887dfe94b1055a"
+    },
+    {
+      "path": "references/pipeline-L4-01-two-step.md",
+      "size": 10006,
+      "sha256": "d902c73c9c4d4734b6d3be03b4d1433d032feb716760bae4ca911173de6397ac"
+    },
+    {
+      "path": "references/pipeline-L4-02-site-based.md",
+      "size": 8259,
+      "sha256": "acff68bc1a55ad54123c4fdc25f32c78b57579886c586dcd8c66081d94772d3e"
+    },
+    {
+      "path": "references/pipeline-L5-01-discordance.md",
+      "size": 3376,
+      "sha256": "d1330effc4dc45ada96b095b6fcefbdc92db09351633c91c157f56d1136e7d4b"
+    },
+    {
+      "path": "references/pipeline-L5-02-discordance-attribution.md",
+      "size": 5884,
+      "sha256": "3a856af09d73c634e32b3ae2021e142ba6dcf8d28aa13e2e5c9c5ad0e9cea3e0"
+    },
+    {
+      "path": "references/rad-seq.md",
+      "size": 2169,
+      "sha256": "afd94033324185d3720972b54a3ed55fe4c8fd83377d44adfbb320bededb9163"
+    },
+    {
+      "path": "references/rna-orthofinder-handoff.md",
+      "size": 11342,
+      "sha256": "a27eca01bd668c0fa2973e87f138d5fe17089a8110c341da462f9fa36e7faa08"
+    },
+    {
+      "path": "references/roadies.md",
+      "size": 11950,
+      "sha256": "ad2f6dcd5000495efa2871fe50fb515211c7adeaef4cdd1d82bb582b9813b2bd"
+    },
+    {
+      "path": "references/route-checks.md",
+      "size": 6386,
+      "sha256": "d7573330e7f15e34a92066ecd8676ea4e18cbc51fcb23c415a4a9980d0082778"
+    },
+    {
+      "path": "references/runtime-paths.md",
+      "size": 9699,
+      "sha256": "3d84d2c00aad7700b24ef0a17aac2a09683a38f705ce2a3dee80dd94cc624285"
+    },
+    {
+      "path": "references/snp-routing.md",
+      "size": 5217,
+      "sha256": "7970d34752a19b94f58f9a575ae70488b22a50370c4d483a4fbeb53dc045c4b5"
+    },
+    {
+      "path": "references/synteny-orthology.md",
+      "size": 23491,
+      "sha256": "dd5d0102b3e71069bc28d5c89524dafbb68fe6249d8004adc188ac305bf36174"
+    },
+    {
+      "path": "references/trigger-phrases.md",
+      "size": 5825,
+      "sha256": "0e1a7064121178c190a660c3269a963e8d8f567e4d453346b634090bc68ede14"
+    },
+    {
+      "path": "references/upstream-guide.md",
+      "size": 6859,
+      "sha256": "5b1ab2542467e9e24d5373a9992d01d3ad14e7d20395d349410e977e02285964"
+    },
+    {
+      "path": "references/waster-branch-lengths.md",
+      "size": 6912,
+      "sha256": "2b40d9a808bd90fb413dae8bac6314b56784c652e8ff577554a4775ed2726730"
+    },
+    {
+      "path": "references/waster-workflow.md",
+      "size": 14273,
+      "sha256": "a26452a61eb7e84ee5828c803b63465c9c9a62b89aaf903a9e0830bf792c33db"
+    },
+    {
+      "path": "references/wga-guide-tree.md",
+      "size": 6283,
+      "sha256": "24224a351c18a664f34dc87e32bd9bdc7cadfb56e6b5b70c4457d9d4f58ff5d8"
+    },
+    {
+      "path": "references/wga-windows.md",
+      "size": 10263,
+      "sha256": "e9733af573ece8261ac53860a9d5d12f00158d82916047ebdab63bdc24fca0e9"
+    },
+    {
+      "path": "references/wga-workflow.md",
+      "size": 20142,
+      "sha256": "d43c3d06e77441ca73c54b3894288fa99888901e78258d1797fdcc46c4da2c11"
+    },
+    {
+      "path": "references/writing.md",
+      "size": 1747,
+      "sha256": "1d4b9fefbc7147999690676446e2a8dc12ca2f2ec81d99e1d933e3e13dfc52f6"
+    },
+    {
+      "path": "scripts/audit_templates.py",
+      "size": 5369,
+      "sha256": "5994bf9d98172f2d7fa9c23c95c95ee85e43fbf8cf4433f79cd4e14c91c221c3"
+    },
+    {
+      "path": "scripts/check_environment.py",
+      "size": 7658,
+      "sha256": "6669cab57c31240b1bfa894cb05e25a8d039170c87bffaf150b95872f0047950"
+    },
+    {
+      "path": "scripts/export_runtime.py",
+      "size": 7397,
+      "sha256": "77ad878a14c2a87758d6c678decf6a175e6a9c085d03da7f2bde085895ba720d"
+    },
+    {
+      "path": "scripts/render_template.py",
+      "size": 6940,
+      "sha256": "8ae2d0aa0dbb5ca4180924ff1685cd5d5c45bd546b4623f992614a2990242644"
+    },
+    {
+      "path": "scripts/runtime_binding.py",
+      "size": 10178,
+      "sha256": "6588663043b8201f329e01a4b2cde86e90723cb079cdf1f1703fc3e713fb598e"
+    },
+    {
+      "path": "scripts/task_requirements.py",
+      "size": 2599,
+      "sha256": "2987c0f4789a721ad035609412d0801dcd510cf7eda90672ab0a18ee044e4dae"
+    },
+    {
+      "path": "SKILL.md",
+      "size": 8005,
+      "sha256": "a41afaf83a5414f94db23a94f62966507578e7094a0a39ec8c8c5337b72b1064"
+    },
+    {
+      "path": "tool-selector/references/comparison-guide.md",
+      "size": 10179,
+      "sha256": "17c0617df4f122ccfea1e22a4d84bfa645057cd78fce89d8f558ac9cdd401667"
+    },
+    {
+      "path": "tool-selector/references/data-routes.md",
+      "size": 64711,
+      "sha256": "ea578dbecb30d50cd800678a3f31372e215142efba6cbe9a8dbfae259a30b9b2"
+    },
+    {
+      "path": "tool-selector/references/qa/alignment.md",
+      "size": 11793,
+      "sha256": "b4f42a3271c68ff3bdfa6d99e7fd44888f2ada76e63eb3a54e7bdb688ab81565"
+    },
+    {
+      "path": "tool-selector/references/qa/boundaries.md",
+      "size": 8034,
+      "sha256": "9e440791f70a42d7ff99f8349830aa142cd8b3eb868bce2f72b305e52d2128ea"
+    },
+    {
+      "path": "tool-selector/references/qa/discordance.md",
+      "size": 1794,
+      "sha256": "6494dad3e9590d55f892c815ec409c6c8f5d49d8d938a0d3b147e03bbb7feed7"
+    },
+    {
+      "path": "tool-selector/references/qa/mapping.md",
+      "size": 5325,
+      "sha256": "470e61322c1e2b890401f7dabb38a99a830d219da42d49a60ba6bcfd588f5f58"
+    },
+    {
+      "path": "tool-selector/references/qa/methods.md",
+      "size": 9940,
+      "sha256": "fa4def2b0b555bf37ce31b9f927ba1fa82e9087ab8e1f262678d6fbdadcfac1d"
+    },
+    {
+      "path": "tool-selector/references/qa/models.md",
+      "size": 2835,
+      "sha256": "c22adac82d5a5b785cde14cf92be4b34ea16034ddc962e01428f9bdeebdf7f35"
+    },
+    {
+      "path": "tool-selector/references/qa/orthology.md",
+      "size": 6689,
+      "sha256": "407e945f0f76535e21cbee1c2f67057e57ddac5cf9cb6615559c242e9b28d71c"
+    },
+    {
+      "path": "tool-selector/references/qa/rad.md",
+      "size": 2587,
+      "sha256": "aa23ca55857056cdf6ca726c739a5f63b6fc2be46fa1f19d1517c1732e57293b"
+    },
+    {
+      "path": "tool-selector/references/qa/snp.md",
+      "size": 2826,
+      "sha256": "5133f372baf3d596bbc5927b5ea13ee0d472e07d8d8aa092cd13300592fae5db"
+    },
+    {
+      "path": "tool-selector/references/qa/trees.md",
+      "size": 6714,
+      "sha256": "80abc55ce96668a6813c3344ff19e9bd1dfc09d5de79b26d50242e3acd0f78f5"
+    },
+    {
+      "path": "tool-selector/references/qa/wga.md",
+      "size": 19650,
+      "sha256": "54187954a5990a411fb26b522802b0de0fa90907eac5080b4565b363a38f98f0"
+    },
+    {
+      "path": "tool-selector/references/taxonomy-guide.md",
+      "size": 5121,
+      "sha256": "63795f633e13a7906c773245c48f43835979164ef6aa3fc20ae6ad31f1c179f0"
+    },
+    {
+      "path": "tool-selector/tool-selector.md",
+      "size": 7005,
+      "sha256": "a465770f979e3ab55cc2e32c2265cdad56fe7bbbcd23a8c0db2da1df74443bd5"
+    },
+    {
+      "path": "VERSION",
+      "size": 6,
+      "sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67"
+    }
+  ]
+}
