@@ -1,0 +1,24 @@
+# CPU dependencies for ROADIES accurate/balanced. Install the native driver
+# separately and bind roadies_root as documented in references/roadies.md.
+# The 0.2.0 Bioconda py311 sampler also needs libboost_program_options.so.1.85.0.
+# Check its runtime libraries on the staged copy before using this environment.
+name: aster_skill_3.11
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11.18
+  - aster=1.23
+  - pasta=1.9.3
+  - lastz=1.04.60
+  - fasttree=2.2.0
+  - raxml-ng=2.0.4
+  - snakemake-minimal=8.30.0
+  - biopython=1.88
+  - pyyaml
+  - ete3
+  - treeswift
+  - seaborn-base
+  - matplotlib-base
+  - numpy
+  - alive-progress

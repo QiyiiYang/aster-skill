@@ -1,0 +1,14 @@
+# Isolated dependencies for the official PartitionFinder v2.1.1 source only.
+# Install its versioned source and launcher separately per references/environment.md.
+name: aster_skill_2.7
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=2.7.18
+  - numpy=1.16.5
+  - scipy=1.2.1
+  - pandas=0.24.2
+  - pytables=3.5.2
+  - pyparsing=2.4.7
+  - scikit-learn=0.20.4

@@ -1,0 +1,12 @@
+# Installed and native-smoke verified on Linux x86-64; exact builds are in the per-site explicit export.
+name: aster_skill_3.12
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12.15
+  - busco=6.1.0
+  - orthofinder=3.2
+  - diamond=2.2.4
+  - famsa=2.4.1
+  - fasttree=2.2.0

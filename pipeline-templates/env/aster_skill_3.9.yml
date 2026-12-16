@@ -1,0 +1,32 @@
+# Isolated L5 descriptive tools. Keep this compatible with PHLAG's Python 3.9 requirement
+# and Twisst's use of NumPy APIs removed in NumPy 2.
+name: aster_skill_l5_py39
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.9
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - biopython=1.85
+  - ete3=3.1.3
+  - matplotlib-base
+  - networkx=3.2.1
+  - phytop=0.3
+  - pip
+  - pip:
+      - DendroPy==5.0.8
+      - dynamax==0.1.5
+      - FastRoot==1.5
+      - jax==0.4.30
+      - jaxlib==0.4.30
+      - cvxopt==1.3.2
+      - hatchling==1.27.0
+      - optax==0.2.3
+      - chex==0.1.87
+      - jaxtyping==0.2.36
+      - scikit-bio==0.7.0
+      - scikit-learn==1.5.2
+      - tensorflow-probability==0.25.0
+      - tqdm==4.66.5
+      - treeswift==1.1.45

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ASTER Phylogenomics"
+  short_description: "Route and validate reproducible ASTER analyses"
+  default_prompt: "Use $aster-skill to design and validate an evidence-grounded ASTER phylogenomics workflow."
